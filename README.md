@@ -4,7 +4,7 @@
   <img align="right" alt="coding_img" width="380" src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif">
   <div>
   
-  - 🔭 I’m currently working on [vite-demo](https://github.com/Zoushen6/vite-demo)
+  - 🔭 I recently contributed to [shadcn-vue](https://github.com/unovue/shadcn-vue)
   
   - 🌱 I’m currently learning **nginx**
   
