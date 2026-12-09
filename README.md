@@ -21,6 +21,18 @@
 </div>
 <br/>
 
+## Open Source Contributions
+
+### [shadcn-vue](https://github.com/unovue/shadcn-vue)
+
+[![PR #1944 — Merged](https://img.shields.io/badge/PR%20%231944-Merged-8957e5?logo=github)](https://github.com/unovue/shadcn-vue/pull/1944)
+[![Released in v2.9.0](https://img.shields.io/badge/Released-v2.9.0-0969da)](https://github.com/unovue/shadcn-vue/releases/tag/v2.9.0)
+
+Improved the CLI's Vue SFC TypeScript-to-JavaScript transpilation with `vue-sfc-transformer` and regression tests, enabling JavaScript-only Vue projects to install TypeScript-authored components.
+
+- [Merged pull request #1944](https://github.com/unovue/shadcn-vue/pull/1944)
+- [Official release notes — credited as @Zoushen6](https://github.com/unovue/shadcn-vue/releases/tag/v2.9.0)
+
 <h2 align="center">Languages and Tools</h2>
 <p align="center"> 
   <img src="https://skillicons.dev/icons?i=css,discord,express,git,github,gitlab,html,js,linux,mysql,nodejs,ps,ts,vscode&perline=10">
