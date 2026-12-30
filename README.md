@@ -4,7 +4,7 @@
   <img align="right" alt="coding_img" width="380" src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif">
   <div>
   
-  - 🔭 I recently contributed to [shadcn-vue](https://github.com/unovue/shadcn-vue)
+  - 🔭 I recently contributed to [shadcn-vue](https://github.com/unovue/shadcn-vue) and [VueUse](https://github.com/vueuse/vueuse)
   
   - 🌱 I’m currently learning **nginx**
   
@@ -22,6 +22,14 @@
 <br/>
 
 ## Open Source Contributions
+
+### [VueUse](https://github.com/vueuse/vueuse)
+
+[![PR #5648 — Merged](https://img.shields.io/badge/PR%20%235648-Merged-8957e5?logo=github)](https://github.com/vueuse/vueuse/pull/5648)
+
+Fixed a reentrancy bug in `useConfirmDialog` that could resolve the wrong Promise when an `onConfirm` or `onCancel` hook opens another dialog. Added regression tests for both hooks to verify independent Promise settlement.
+
+- [Merged pull request #5648](https://github.com/vueuse/vueuse/pull/5648)
 
 ### [shadcn-vue](https://github.com/unovue/shadcn-vue)
 
