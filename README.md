@@ -23,14 +23,6 @@
 
 ## Open Source Contributions
 
-### [VueUse](https://github.com/vueuse/vueuse)
-
-[![PR #5648 — Merged](https://img.shields.io/badge/PR%20%235648-Merged-8957e5?logo=github)](https://github.com/vueuse/vueuse/pull/5648)
-
-Fixed a reentrancy bug in `useConfirmDialog` that could resolve the wrong Promise when an `onConfirm` or `onCancel` hook opens another dialog. Added regression tests for both hooks to verify independent Promise settlement.
-
-- [Merged pull request #5648](https://github.com/vueuse/vueuse/pull/5648)
-
 ### [shadcn-vue](https://github.com/unovue/shadcn-vue)
 
 [![PR #1944 — Merged](https://img.shields.io/badge/PR%20%231944-Merged-8957e5?logo=github)](https://github.com/unovue/shadcn-vue/pull/1944)
@@ -40,6 +32,14 @@ Improved the CLI's Vue SFC TypeScript-to-JavaScript transpilation with `vue-sfc-
 
 - [Merged pull request #1944](https://github.com/unovue/shadcn-vue/pull/1944)
 - [Official release notes — credited as @Zoushen6](https://github.com/unovue/shadcn-vue/releases/tag/v2.9.0)
+
+### [VueUse](https://github.com/vueuse/vueuse)
+
+[![PR #5648 — Merged](https://img.shields.io/badge/PR%20%235648-Merged-8957e5?logo=github)](https://github.com/vueuse/vueuse/pull/5648)
+
+Fixed a reentrancy bug in `useConfirmDialog` that could resolve the wrong Promise when an `onConfirm` or `onCancel` hook opens another dialog. Added regression tests for both hooks to verify independent Promise settlement.
+
+- [Merged pull request #5648](https://github.com/vueuse/vueuse/pull/5648)
 
 <h2 align="center">Languages and Tools</h2>
 <p align="center"> 
